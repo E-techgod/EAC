@@ -83,7 +83,7 @@ function pickProvider() {
 
 // ---- per-provider calls (each returns { ok, status, text, detail }) ---------
 async function callGroq(messages) {
-  const model = process.env.GROQ_MODEL || "llama-3.3-70b-versatile";
+  const model = process.env.GROQ_MODEL || "openai/gpt-oss-20b";
   const r = await fetch("https://api.groq.com/openai/v1/chat/completions", {
     method: "POST",
     headers: {
