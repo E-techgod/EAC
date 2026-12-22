@@ -32,6 +32,7 @@
     <b>Elias Arellano Campos</b><span>/ AI Engineer</span>
   </a>
   <div class="nav-links">
+    <a href="#experience" class="hide-sm">Experience</a>
     <a href="#work" class="hide-sm">Work</a>
     <a href="#agent" class="hide-sm">Ask the agent</a>
     <a href="#stack" class="hide-sm">Stack</a>
@@ -44,14 +45,14 @@
 <header class="hero" id="top" data-screen-label="Hero">
   <canvas id="wave"></canvas>
   <div class="wrap">
-    <div class="status reveal"><span class="led"></span> Open to AI / ML Engineer roles · Available May 2026</div>
+    <div class="status reveal"><span class="led"></span> Open to AI Engineer &amp; Data Scientist roles · Austin or remote</div>
     <h1 class="reveal">
       I build AI systems<br />that ship —<br /><span class="grad">and I measure<br />everything.</span>
     </h1>
     <p class="sub reveal">
-      <b>Elias Arellano Campos</b> — AI Engineer specializing in <b>deep learning</b> and <b>GenAI</b>.
-      From 23-channel EEG seizure detection to RAG agents and production fraud models, I design
-      end-to-end systems and prove them with hard numbers.
+      <b>Elias Arellano Campos</b> — AI Engineer building <b>reliable agent workflows</b>, <b>document AI</b> and <b>evaluation</b>.
+      From a production LLM app for an insurance brokerage to a multi-agent software factory and
+      seizure detection on pediatric EEG, I ship complete systems and prove them with hard numbers.
     </p>
     <div class="hero-cta reveal">
       <a href="#work" class="btn primary">See selected work <span class="arr">↗</span></a>
@@ -60,7 +61,7 @@
     <div class="facts reveal">
       <div class="fact"><div class="k">Based in</div><div class="v">Houston, TX</div></div>
       <div class="fact"><div class="k">Education</div><div class="v">B.S. CS — Magna Cum Laude</div></div>
-      <div class="fact"><div class="k">Focus</div><div class="v">Deep Learning · GenAI</div></div>
+      <div class="fact"><div class="k">Focus</div><div class="v">Agents · Document AI · ML</div></div>
       <div class="fact"><div class="k">Work auth</div><div class="v">U.S. OPT · No sponsorship</div></div>
     </div>
   </div>
@@ -70,6 +71,7 @@
 <!-- ============ TECH MARQUEE ============ -->
 <div class="marquee" aria-label="Tech stack">
   <div class="marquee-track" id="mqTrack">
+    <span class="mq">LangGraph</span><span class="mq-sep">◆</span>
     <span class="mq">PyTorch</span><span class="mq-sep">◆</span>
     <span class="mq">TensorFlow</span><span class="mq-sep">◆</span>
     <span class="mq">scikit-learn</span><span class="mq-sep">◆</span>
@@ -78,10 +80,11 @@
     <span class="mq">RAG</span><span class="mq-sep">◆</span>
     <span class="mq">Prompt Engineering</span><span class="mq-sep">◆</span>
     <span class="mq">OpenCV</span><span class="mq-sep">◆</span>
-    <span class="mq">MediaPipe</span><span class="mq-sep">◆</span>
+    <span class="mq">Docling</span><span class="mq-sep">◆</span>
     <span class="mq">SHAP</span><span class="mq-sep">◆</span>
     <span class="mq">XGBoost</span><span class="mq-sep">◆</span>
-    <span class="mq">Flask</span><span class="mq-sep">◆</span>
+    <span class="mq">TypeScript</span><span class="mq-sep">◆</span>
+    <span class="mq">Next.js</span><span class="mq-sep">◆</span>
     <span class="mq">Streamlit</span><span class="mq-sep">◆</span>
     <span class="mq">pandas</span><span class="mq-sep">◆</span>
     <span class="mq">NumPy</span><span class="mq-sep">◆</span>
@@ -102,32 +105,165 @@
     <div class="metric reveal">
       <div class="big" data-count="97.1" data-dec="1">0.0<span class="unit">%</span></div>
       <div class="lab">F1 on the fraud class</div>
-      <div class="ctx">108K-sample holdout · 0.999 ROC-AUC</div>
+      <div class="ctx">27K-row rebalanced holdout · 0.999 ROC-AUC</div>
     </div>
     <div class="metric reveal">
       <div class="big"><span class="unit">+</span><span data-count="47.7" data-dec="1">0.0</span><span class="unit">%</span></div>
       <div class="lab">Retrieval precision over baseline</div>
-      <div class="ctx">SBERT semantic search · −83% docs</div>
+      <div class="ctx">SBERT semantic search · 5 test queries</div>
     </div>
     <div class="metric reveal">
-      <div class="big" data-count="210" data-dec="0">0<span class="unit">K+</span></div>
-      <div class="lab">Reviews processed end-to-end</div>
-      <div class="ctx">Custom NLP preprocessing · Flask API</div>
+      <div class="big" data-count="2982" data-dec="0">0</div>
+      <div class="lab">Tests passing in Navora</div>
+      <div class="ctx">96% line + branch coverage · offline CI</div>
     </div>
   </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section class="section wrap" id="experience">
+  <div class="reveal">
+    <div class="eyebrow"><span class="num">01</span> Experience</div>
+    <h2 class="h-sec">Shipping AI into a real<br />insurance business.</h2>
+  </div>
+  <article class="proj reveal" data-screen-label="Experience: ASB">
+    <div class="proj-meta">
+      <div class="proj-index">AUG 2026 — PRESENT · TOMBALL, TX</div>
+      <div class="proj-domain"><span class="sq"></span> American Smart Business LLC</div>
+      <h3>AI Software Engineer<br />(part-time)</h3>
+      <p class="blurb">I'm the sole developer of an AI operations platform for a Mexican insurance brokerage that places policies with one of Mexico's largest insurers. I've shipped a production assessment app and a policy-extraction pipeline, and I'm building the platform's core.</p>
+      <div class="stack"><span>TypeScript</span><span>Nx</span><span>Next.js</span><span>Python</span><span>LLM APIs</span><span>Docling</span></div>
+    </div>
+    <div class="proj-body">
+      <div class="viz-block">
+        <div class="viz-title">Platform core · one event contract across business modules</div>
+        <div class="flow">
+          <div class="flow-node"><span class="fn-tag">Domains</span><span class="fn-label">Clients · Policies · Claims</span></div>
+          <span class="flow-arrow">→</span>
+          <div class="flow-node acc"><span class="fn-tag">Core</span><span class="fn-label">Canonical IDs · events</span></div>
+          <span class="flow-arrow">→</span>
+          <div class="flow-node"><span class="fn-tag">Consumers</span><span class="fn-label">Modules · AI agents</span></div>
+        </div>
+      </div>
+      <div class="kstrip">
+        <div class="k"><div class="n">1</div><div class="l">Developer · sole owner</div></div>
+        <div class="k"><div class="n">Live</div><div class="l">Assessment app in production</div></div>
+        <div class="k"><div class="n">9</div><div class="l">Business domains</div></div>
+      </div>
+    </div>
+  </article>
 </section>
 
 <!-- ============ WORK ============ -->
 <main class="section wrap" id="work">
   <div class="reveal">
-    <div class="eyebrow"><span class="num">01</span> Selected work</div>
-    <h2 class="h-sec">Five systems, built end-to-end<br />and held to the numbers.</h2>
-    <p class="lead">Architecture, training, evaluation, deployment — straight from GitHub, every result reproducible. Skim the diagrams; the detail's in the repos.</p>
+    <div class="eyebrow"><span class="num">02</span> Selected work</div>
+    <h2 class="h-sec">Six systems, built end-to-end<br />and held to the numbers.</h2>
+    <p class="lead">Agents, document AI and machine learning — architecture, evaluation and deployment, with every number traceable to code. Skim the diagrams; the detail's in the repos.</p>
   </div>
+
+  <article class="proj reveal" data-screen-label="Project: Navora">
+    <div class="proj-meta">
+      <div class="proj-index">PROJECT 01 — IN DEVELOPMENT</div>
+      <div class="proj-domain"><span class="sq"></span> Agents · Orchestration</div>
+      <h3>Navora</h3>
+      <p class="blurb">An agentic software factory where every agent step is typed, gated and replayable.</p>
+      <div class="stack"><span>Python 3.14</span><span>LangGraph</span><span>LangSmith</span><span>BAML</span><span>SQLite</span><span>Anthropic API</span></div>
+      <a class="proj-link" href="https://github.com/Prokalo/Navora" target="_blank" rel="noopener">View repository <span>↗</span></a>
+    </div>
+    <div class="proj-body">
+      <div class="viz-block">
+        <div class="viz-title">Run lifecycle</div>
+        <div class="flow">
+          <div class="flow-node"><span class="fn-tag">Intake</span><span class="fn-label">Typed spec</span></div>
+          <span class="flow-arrow">→</span>
+          <div class="flow-node"><span class="fn-tag">Plan</span><span class="fn-label">Agent handoffs</span></div>
+          <span class="flow-arrow">→</span>
+          <div class="flow-node acc"><span class="fn-tag">Gate</span><span class="fn-label">Human approval</span></div>
+          <span class="flow-arrow">→</span>
+          <div class="flow-node"><span class="fn-tag">Ledger</span><span class="fn-label">Append-only events</span></div>
+          <span class="flow-arrow">→</span>
+          <div class="flow-node"><span class="fn-tag">Recover</span><span class="fn-label">Replay · resume</span></div>
+        </div>
+        <p class="viz-cap">Navora coordinates AI agents across the software lifecycle on LangGraph. Each handoff is a typed record, humans approve at gates, and an append-only event ledger lets any run be replayed or resumed after a crash. It runs <b>offline with mocked models</b> today; live providers come next.</p>
+      </div>
+      <div class="kstrip">
+        <div class="k"><div class="n">2,982</div><div class="l">Tests passing</div></div>
+        <div class="k"><div class="n">96%</div><div class="l">Line + branch coverage</div></div>
+        <div class="k"><div class="n">17</div><div class="l">Gate scenarios</div></div>
+      </div>
+    </div>
+  </article>
+
+  <article class="proj reveal" data-screen-label="Project: Insurance Needs Assessment">
+    <div class="proj-meta">
+      <div class="proj-index">PROJECT 02 — IN PRODUCTION</div>
+      <div class="proj-domain"><span class="sq"></span> GenAI · Insurance</div>
+      <h3>Insurance Needs<br />Assessment</h3>
+      <p class="blurb">A live client app where rules do the scoring and an LLM only explains it.</p>
+      <div class="stack"><span>Next.js</span><span>Node 22</span><span>zod</span><span>react-pdf</span><span>Groq / Anthropic</span><span>Vercel</span></div>
+      <div class="proj-link" style="opacity:.7">Private client work · no public repo</div>
+    </div>
+    <div class="proj-body">
+      <div class="viz-block">
+        <div class="viz-title">Rules score, the LLM explains</div>
+        <div class="flow">
+          <div class="flow-node"><span class="fn-tag">Input</span><span class="fn-label">20 answers</span></div>
+          <span class="flow-arrow">→</span>
+          <div class="flow-node"><span class="fn-tag">Score</span><span class="fn-label">Rules engine</span></div>
+          <span class="flow-arrow">→</span>
+          <div class="flow-node acc"><span class="fn-tag">Explain</span><span class="fn-label">LLM summary</span></div>
+          <span class="flow-arrow">→</span>
+          <div class="flow-node"><span class="fn-tag">Check</span><span class="fn-label">Schema validation</span></div>
+          <span class="flow-arrow">→</span>
+          <div class="flow-node"><span class="fn-tag">Output</span><span class="fn-label">Web report + PDF</span></div>
+        </div>
+        <p class="viz-cap">Twenty answers become a ranked web report and a downloadable PDF for an insurance brokerage’s clients. The LLM drafts the summary from the computed results; its output is <b>validated</b>, and a template takes over if it fails.</p>
+      </div>
+      <div class="kstrip">
+        <div class="k"><div class="n">3</div><div class="l">Ranked priorities</div></div>
+        <div class="k"><div class="n">20</div><div class="l">Questions per assessment</div></div>
+        <div class="k"><div class="n">Live</div><div class="l">In production on Vercel</div></div>
+      </div>
+    </div>
+  </article>
+
+  <article class="proj reveal" data-screen-label="Project: Insurance Policy Extraction">
+    <div class="proj-meta">
+      <div class="proj-index">PROJECT 03</div>
+      <div class="proj-domain"><span class="sq"></span> Document AI · Local LLMs</div>
+      <h3>Insurance Policy<br />Extraction</h3>
+      <p class="blurb">Spanish policy PDFs to schema-valid JSON, with the LLM never as the final authority.</p>
+      <div class="stack"><span>Python</span><span>Docling</span><span>Ollama · qwen3:8b</span><span>PyMuPDF</span><span>JSON Schema</span></div>
+      <a class="proj-link" href="https://github.com/Prokalo/policy-extraction-pipeline" target="_blank" rel="noopener">View repository <span>↗</span></a>
+    </div>
+    <div class="proj-body">
+      <div class="viz-block">
+        <div class="viz-title">Extraction pipeline</div>
+        <div class="flow">
+          <div class="flow-node"><span class="fn-tag">Layout</span><span class="fn-label">Docling</span></div>
+          <span class="flow-arrow">→</span>
+          <div class="flow-node"><span class="fn-tag">Route</span><span class="fn-label">Confidence ≥ 90</span></div>
+          <span class="flow-arrow">→</span>
+          <div class="flow-node acc"><span class="fn-tag">Extract</span><span class="fn-label">Local LLM</span></div>
+          <span class="flow-arrow">→</span>
+          <div class="flow-node"><span class="fn-tag">Repair</span><span class="fn-label">Deterministic parser</span></div>
+          <span class="flow-arrow">→</span>
+          <div class="flow-node"><span class="fn-tag">Validate</span><span class="fn-label">Schema + rules</span></div>
+        </div>
+        <p class="viz-cap">A router decides whether a document fits before any LLM call; low-confidence documents go to <b>manual review</b>. A deterministic parser re-reads the PDF to repair coverage rows, and JSON Schema plus business rules validate the result.</p>
+      </div>
+      <div class="kstrip">
+        <div class="k"><div class="n">Local</div><div class="l">LLM, no API calls</div></div>
+        <div class="k"><div class="n">≥90</div><div class="l">Routing confidence</div></div>
+        <div class="k"><div class="n">JSON</div><div class="l">Schema-validated</div></div>
+      </div>
+    </div>
+  </article>
 
   <!-- FLAGSHIP: EEG -->
   <article class="proj flagship reveal" data-screen-label="Project: EEG">
-    <div class="proj-index">PROJECT 01 — FLAGSHIP</div>
+    <div class="proj-index">PROJECT 04 — DATA SCIENCE</div>
     <div class="proj-domain"><span class="sq"></span> Deep Learning · Healthcare</div>
     <h3>EEG Seizure Detection</h3>
     <p class="blurb">Four architectures benchmarked for seizure-onset detection on 23-channel pediatric EEG — measuring exactly what temporal modeling adds.</p>
@@ -207,10 +343,10 @@
   <!-- FRAUD -->
   <article class="proj reveal" data-screen-label="Project: Fraud">
     <div class="proj-meta">
-      <div class="proj-index">PROJECT 02</div>
+      <div class="proj-index">PROJECT 05</div>
       <div class="proj-domain"><span class="sq"></span> Machine Learning · Fintech</div>
       <h3>Fraud Detection System</h3>
-      <p class="blurb">Random Forest tuned for high recall with near-zero false alarms — every decision SHAP-explainable.</p>
+      <p class="blurb">A Random Forest trained on 6.36M transactions that shows why it flagged each one, with SHAP.</p>
       <div class="stack"><span>scikit-learn</span><span>Random Forest</span><span>SHAP</span><span>pandas</span></div>
       <a class="proj-link" href="https://github.com/E-techgod/fraud-detection-ml" target="_blank" rel="noopener">View repository <span>↗</span></a>
     </div>
@@ -228,7 +364,7 @@
           <div class="cm-cell err"><span class="cmn">84</span><span class="cml">False pos · false alarm</span></div>
           <div class="cm-cell muted"><span class="check">✓</span><span class="cml">True neg · cleared</span></div>
         </div>
-        <p class="viz-cap">Holdout test set. <b>2,016</b> fraud caught vs only <b>84</b> false alarms; FN inferred from 98.2% recall. TN = the large majority of legitimate transactions, correctly cleared.</p>
+        <p class="viz-cap">Rebalanced holdout of <b>27,054</b> rows (2,053 fraud). <b>2,016</b> fraud caught vs <b>84</b> false alarms. Precision will be lower at real-world fraud rates (about 0.13%).</p>
       </div>
       <div class="viz-2" style="margin-top:30px">
         <div class="viz-block">
@@ -254,175 +390,58 @@
         <div class="k"><div class="n">97.1<span class="u">%</span></div><div class="l">F1 · fraud</div></div>
         <div class="k"><div class="n">98.2<span class="u">%</span></div><div class="l">Recall</div></div>
         <div class="k"><div class="n">96.0<span class="u">%</span></div><div class="l">Precision</div></div>
-        <div class="k"><div class="n">99.55<span class="u">%</span></div><div class="l">Accuracy</div></div>
+        <div class="k"><div class="n">0.999</div><div class="l">ROC-AUC</div></div>
       </div>
     </div>
   </article>
 
-  <!-- AMAZON -->
-  <article class="proj reveal" data-screen-label="Project: Search">
+  <article class="proj reveal" data-screen-label="Project: LLM Engineering Toolkit">
     <div class="proj-meta">
-      <div class="proj-index">PROJECT 03</div>
-      <div class="proj-domain"><span class="sq"></span> NLP · Information Retrieval</div>
-      <h3>Amazon Opinion<br />Search Engine</h3>
-      <p class="blurb">Swapped Boolean keyword search for SBERT semantic retrieval over 210K+ reviews — higher precision, far less noise.</p>
-      <div class="stack"><span>SBERT</span><span>NLP</span><span>Flask</span><span>Inverted index</span></div>
-      <a class="proj-link" href="https://github.com/E-techgod/amazon_search_engine" target="_blank" rel="noopener">View repository <span>↗</span></a>
+      <div class="proj-index">PROJECT 06</div>
+      <div class="proj-domain"><span class="sq"></span> LLM Engineering</div>
+      <h3>LLM Engineering<br />Toolkit</h3>
+      <p class="blurb">Three small, tested libraries for working across LLM providers.</p>
+      <div class="stack"><span>Python</span><span>Groq</span><span>Anthropic</span><span>OpenAI</span><span>Gemini</span><span>Pydantic</span><span>pytest</span></div>
+      <a class="proj-link" href="https://github.com/E-techgod/llm-chatbot" target="_blank" rel="noopener">View repository <span>↗</span></a>
     </div>
     <div class="proj-body">
       <div class="viz-block">
-        <div class="viz-title">Retrieval pipeline</div>
+        <div class="viz-title">Three repos, one theme: provider-independent LLM code</div>
         <div class="flow">
-          <div class="flow-node"><span class="fn-tag">Query</span><span class="fn-label">"audio quality: poor"</span></div>
+          <div class="flow-node"><span class="fn-tag">Chat</span><span class="fn-label">4-provider fallback</span></div>
           <span class="flow-arrow">→</span>
-          <div class="flow-node"><span class="fn-tag">Clean</span><span class="fn-label">Preprocess</span></div>
+          <div class="flow-node acc"><span class="fn-tag">Client</span><span class="fn-label">One streaming API</span></div>
           <span class="flow-arrow">→</span>
-          <div class="flow-node acc"><span class="fn-tag">Embed</span><span class="fn-label">SBERT</span></div>
-          <span class="flow-arrow">→</span>
-          <div class="flow-node"><span class="fn-tag">Match</span><span class="fn-label">Cosine top-k</span></div>
-          <span class="flow-arrow">→</span>
-          <div class="flow-node"><span class="fn-tag">Output</span><span class="fn-label">Ranked reviews</span></div>
+          <div class="flow-node"><span class="fn-tag">Extract</span><span class="fn-label">Tool calling + evals</span></div>
         </div>
-      </div>
-      <div class="viz-2" style="margin-top:30px">
-        <div class="viz-block">
-          <div class="viz-title">Avg precision ↑ (higher better)</div>
-          <div class="barchart">
-            <div class="bc-row best"><span class="bc-label">SBERT</span><span class="bc-track"><span class="bc-fill" data-w="57.8"></span></span><span class="bc-val">0.578</span></div>
-            <div class="bc-row"><span class="bc-label">Lang. model</span><span class="bc-track"><span class="bc-fill" data-w="55.0"></span></span><span class="bc-val">0.550</span></div>
-            <div class="bc-row"><span class="bc-label">Boolean</span><span class="bc-track"><span class="bc-fill" data-w="39.1"></span></span><span class="bc-val">0.391</span></div>
-          </div>
-        </div>
-        <div class="viz-block">
-          <div class="viz-title">Docs retrieved ↓ (lower better)</div>
-          <div class="barchart">
-            <div class="bc-row down"><span class="bc-label">Boolean</span><span class="bc-track"><span class="bc-fill" data-w="100"></span></span><span class="bc-val">1,278</span></div>
-            <div class="bc-row down"><span class="bc-label">Lang. model</span><span class="bc-track"><span class="bc-fill" data-w="45.5"></span></span><span class="bc-val">582</span></div>
-            <div class="bc-row best"><span class="bc-label">SBERT</span><span class="bc-track"><span class="bc-fill" data-w="16.9"></span></span><span class="bc-val">216</span></div>
-          </div>
-        </div>
-      </div>
-      <p class="viz-cap">Five real-world opinion queries · <b>+47.7%</b> precision (0.39 → 0.58) while cutting retrieved docs <b>83%</b>. Deployed as a Flask API.</p>
-      <div class="viz-block" style="margin-top:28px">
-        <div class="viz-title">Evaluation queries · aspect → opinion</div>
-        <div class="chipset">
-          <span class="qc">audio quality <span class="qa">→</span> <em>poor</em></span>
-          <span class="qc">wifi signal <span class="qa">→</span> <em>strong</em></span>
-          <span class="qc">mouse button <span class="qa">→</span> <em>click problem</em></span>
-          <span class="qc">gps map <span class="qa">→</span> <em>useful</em></span>
-          <span class="qc">image quality <span class="qa">→</span> <em>sharp</em></span>
-        </div>
-      </div>
-    </div>
-  </article>
-
-  <!-- F1 CV -->
-  <article class="proj reveal" data-screen-label="Project: F1">
-    <div class="proj-meta">
-      <div class="proj-index">PROJECT 04</div>
-      <div class="proj-domain"><span class="sq"></span> Computer Vision · Real-time</div>
-      <h3>F1 Driver<br />Recognition</h3>
-      <p class="blurb">Real-time perception: webcam → face ID → API logging → live dashboard, recognition and overlay in under 100ms.</p>
-      <div class="stack"><span>OpenCV</span><span>KNN</span><span>Streamlit</span><span>Flask</span><span>SQLite</span></div>
-      <a class="proj-link" href="https://github.com/E-techgod/f1_driver_recognition" target="_blank" rel="noopener">View repository <span>↗</span></a>
-    </div>
-    <div class="proj-body">
-      <div class="viz-block">
-        <div class="shot">
-          <img src="assets/f1-recognition-demo.png" alt="Live F1 driver recognition: green bounding box around the detected face, name label, and a real-time stats dossier overlay" loading="lazy" />
-          <div class="shot-cap"><span class="led"></span> <b>Live capture</b> — face detected → driver identified → stats dossier rendered, &lt;100ms</div>
-        </div>
-      </div>
-      <div class="viz-block">
-        <div class="viz-title">Pipeline architecture</div>
-        <div class="flow">
-          <div class="flow-node"><span class="fn-tag">Capture</span><span class="fn-label">Webcam</span></div>
-          <span class="flow-arrow">→</span>
-          <div class="flow-node"><span class="fn-tag">Detect</span><span class="fn-label">Haar cascade</span></div>
-          <span class="flow-arrow">→</span>
-          <div class="flow-node acc"><span class="fn-tag">Classify</span><span class="fn-label">KNN face ID</span></div>
-          <span class="flow-arrow">→</span>
-          <div class="flow-node"><span class="fn-tag">Log</span><span class="fn-label">Flask → SQLite</span></div>
-          <span class="flow-arrow">→</span>
-          <div class="flow-node"><span class="fn-tag">Visualize</span><span class="fn-label">Streamlit</span></div>
-        </div>
+        <p class="viz-cap"><a href="https://github.com/E-techgod/llm-chatbot" target="_blank" rel="noopener">llm-chatbot</a> falls back across four providers; <a href="https://github.com/E-techgod/multi-model-api-wrapper" target="_blank" rel="noopener">multi-model-api-wrapper</a> gives one streaming client with normalized errors and cost tracking; <a href="https://github.com/E-techgod/pdf-data-extractor" target="_blank" rel="noopener">pdf-data-extractor</a> does tool-calling extraction scored against a golden set.</p>
       </div>
       <div class="kstrip">
-        <div class="k"><div class="n">&lt;100<span class="u">ms</span></div><div class="l">Detect → overlay</div></div>
-        <div class="k"><div class="n">10</div><div class="l">Drivers</div></div>
-        <div class="k"><div class="n">0–100</div><div class="l">Fantasy score</div></div>
-      </div>
-      <div class="viz-block" style="margin-top:30px">
-        <div class="viz-title">Driver roster · trained classes</div>
-        <div class="chipset">
-          <span class="qc">Verstappen</span><span class="qc">Hamilton</span><span class="qc">Leclerc</span>
-          <span class="qc">Piastri</span><span class="qc">Norris</span><span class="qc">Antonelli</span>
-          <span class="qc">Alonso</span><span class="qc">Sainz</span><span class="qc">Albon</span><span class="qc">Russell</span>
-        </div>
-      </div>
-      <div class="viz-block">
-        <div class="viz-title">Fantasy scoring engine · weighted factors</div>
-        <div class="chipset">
-          <span class="qc">Wins</span><span class="qc">Podiums</span><span class="qc">Points / race</span>
-          <span class="qc">Win → podium conv.</span><span class="qc">Pole → win conv.</span>
-          <span class="qc">Fastest laps</span><span class="qc">DNF rate <em>penalty</em></span>
-        </div>
+        <div class="k"><div class="n">4</div><div class="l">Providers</div></div>
+        <div class="k"><div class="n">203</div><div class="l">Tests across two repos</div></div>
+        <div class="k"><div class="n">CI</div><div class="l">GitHub Actions</div></div>
       </div>
     </div>
   </article>
 
-  <!-- RAG -->
-  <article class="proj reveal" data-screen-label="Project: RAG">
-    <div class="proj-meta">
-      <div class="proj-index">PROJECT 05</div>
-      <div class="proj-domain"><span class="sq"></span> GenAI · Retrieval-Augmented</div>
-      <h3>Tennis Coach<br />RAG Agent</h3>
-      <p class="blurb">A beginner-friendly tennis assistant that answers from uploaded coaching PDFs — TF-IDF retrieval feeding Gemini for cited, grounded answers.</p>
-      <div class="stack"><span>Gemini API</span><span>Streamlit</span><span>pdf.js</span><span>TF-IDF</span><span>RAG</span></div>
-      <a class="proj-link" href="https://github.com/E-techgod/AI-Tennis" target="_blank" rel="noopener">View repository <span>↗</span></a>
+  <div class="reveal" style="margin-top:40px">
+    <div class="viz-title">More projects</div>
+    <div class="chipset">
+      <a class="qc" href="https://github.com/E-techgod/amazon_search_engine" target="_blank" rel="noopener">Amazon opinion search <em>· AP 0.39 → 0.58</em></a>
+      <a class="qc" href="https://github.com/E-techgod/f1_driver_recognition" target="_blank" rel="noopener">F1 driver recognition <em>· &lt;100 ms</em></a>
+      <a class="qc" href="https://github.com/E-techgod/AI-Tennis" target="_blank" rel="noopener">Tennis RAG coach</a>
+      <a class="qc" href="https://github.com/E-techgod/document-chunker" target="_blank" rel="noopener">Document chunker <em>· 0 bad splits</em></a>
     </div>
-    <div class="proj-body">
-      <div class="viz-block">
-        <div class="shot">
-          <img src="assets/rag-tennis-demo.png" alt="AI Tennis RAG agent UI: sidebar with API key, uploaded tennis PDFs and a knowledge base of 3 docs and 117 chunks; the chat answers beginner questions with source-cited passages and refuses an out-of-scope question about Max Verstappen" loading="lazy" />
-          <div class="shot-cap"><span class="led"></span> <b>AI Tennis</b> — the deployed agent grounds answers in uploaded docs (source-cited, e.g. &ldquo;6 source chunks retrieved&rdquo;) and correctly refuses off-topic questions like &ldquo;Who is Max Verstappen?&rdquo;</div>
-        </div>
-      </div>
-      <div class="viz-block">
-        <div class="viz-title">Retrieval-augmented generation flow</div>
-        <div class="flow">
-          <div class="flow-node"><span class="fn-tag">Source</span><span class="fn-label">PDF / text</span></div>
-          <span class="flow-arrow">→</span>
-          <div class="flow-node"><span class="fn-tag">Split</span><span class="fn-label">Overlapping chunks</span></div>
-          <span class="flow-arrow">→</span>
-          <div class="flow-node"><span class="fn-tag">Index</span><span class="fn-label">TF-IDF</span></div>
-          <span class="flow-arrow">→</span>
-          <div class="flow-node"><span class="fn-tag">Retrieve</span><span class="fn-label">Cosine top-k</span></div>
-          <span class="flow-arrow">→</span>
-          <div class="flow-node acc"><span class="fn-tag">Generate</span><span class="fn-label">Gemini</span></div>
-          <span class="flow-arrow">→</span>
-          <div class="flow-node"><span class="fn-tag">Answer</span><span class="fn-label">Cited + grounded</span></div>
-        </div>
-        <p class="viz-cap">Overlapping chunks prevent context fragmentation; answers carry <b>source attribution</b> back to the retrieved passages. The same pattern powers the live agent below.</p>
-        <div class="chipset" style="margin-top:22px">
-          <span class="qc">PDF + text ingestion</span>
-          <span class="qc">Overlapping chunks</span>
-          <span class="qc">TF-IDF + cosine</span>
-          <span class="qc">Similarity scoring</span>
-          <span class="qc">Source-attributed <em>answers</em></span>
-        </div>
-      </div>
-    </div>
-  </article>
+  </div>
 </main>
 
 <!-- ============ ASK THE AGENT ============ -->
 <section class="agent-sec section" id="agent" data-screen-label="Ask the agent">
   <div class="wrap">
     <div class="agent-head reveal">
-      <div class="eyebrow"><span class="num">02</span> Proof, not promises</div>
+      <div class="eyebrow"><span class="num">03</span> Proof, not promises</div>
       <h2 class="h-sec">Don't read about my GenAI work.<br />Talk to it.</h2>
-      <p class="lead">This terminal is a retrieval-grounded agent that answers questions about my background using my real résumé and project data — built with the same RAG pattern as Project 05. Ask it anything.</p>
+      <p class="lead">This terminal is a retrieval-grounded agent that answers questions about my background using my real résumé and project data — built with the same retrieval-grounded pattern as my RAG work. Ask it anything.</p>
     </div>
 
     <div class="term reveal">
@@ -444,7 +463,7 @@
         <div class="suggest" id="suggest">
           <button data-q="What's the most impressive result on this page?">Most impressive result?</button>
           <button data-q="Summarize the EEG seizure detection project and why it matters.">EEG project deep-dive</button>
-          <button data-q="Why CNN+GRU over LSTM for the EEG model, and what tradeoffs were involved?">Why CNN+GRU over LSTM?</button>
+          <button data-q="What is Navora and how does it keep agent runs reliable?">What is Navora?</button>
           <button data-q="What's Elias's experience with GenAI, LLMs and RAG?">GenAI &amp; RAG experience</button>
           <button data-q="Why should I hire Elias as an AI Engineer?">Why hire Elias?</button>
           <button data-q="What's his work authorization and availability?">Availability &amp; work auth</button>
@@ -468,32 +487,32 @@
 <!-- ============ STACK ============ -->
 <section class="section wrap" id="stack">
   <div class="reveal">
-    <div class="eyebrow"><span class="num">03</span> Capabilities</div>
-    <h2 class="h-sec">A full-stack ML toolkit,<br />from architecture to API.</h2>
+    <div class="eyebrow"><span class="num">04</span> Capabilities</div>
+    <h2 class="h-sec">From agents and document AI<br />to deep learning.</h2>
   </div>
   <div class="caps reveal">
     <div class="cap">
       <div class="h">ML &amp; Deep Learning</div>
       <div class="chipset">
-        <span class="qc">PyTorch</span><span class="qc">TensorFlow</span><span class="qc">scikit-learn</span><span class="qc">XGBoost</span><span class="qc">CNN</span><span class="qc">LSTM</span><span class="qc">GRU</span><span class="qc">TCN</span><span class="qc">Imbalanced data</span><span class="qc">Threshold tuning</span>
+        <span class="qc">PyTorch</span><span class="qc">TensorFlow</span><span class="qc">scikit-learn</span><span class="qc">XGBoost</span><span class="qc">CNN</span><span class="qc">LSTM</span><span class="qc">GRU</span><span class="qc">TCN</span><span class="qc">Imbalanced data</span><span class="qc">Threshold tuning</span><span class="qc">SHAP</span><span class="qc">Saliency maps</span>
       </div>
     </div>
     <div class="cap">
       <div class="h">GenAI &amp; NLP</div>
       <div class="chipset">
-        <span class="qc">Claude / LLM APIs</span><span class="qc">RAG</span><span class="qc">Prompt engineering</span><span class="qc">SBERT</span><span class="qc">Semantic search</span><span class="qc">TF-IDF</span><span class="qc">NLP preprocessing</span>
+        <span class="qc">Anthropic · OpenAI · Gemini · Groq APIs</span><span class="qc">RAG</span><span class="qc">pgvector</span><span class="qc">Prompt engineering</span><span class="qc">SBERT</span><span class="qc">Semantic search</span><span class="qc">TF-IDF</span><span class="qc">NLP preprocessing</span>
       </div>
     </div>
     <div class="cap">
-      <div class="h">Vision &amp; Explainability</div>
+      <div class="h">Agents &amp; Document AI</div>
       <div class="chipset">
-        <span class="qc">OpenCV</span><span class="qc">MediaPipe</span><span class="qc">KNN face rec.</span><span class="qc">SHAP</span><span class="qc">Saliency maps</span><span class="qc">Error analysis</span>
+        <span class="qc">LangGraph</span><span class="qc">LangChain</span><span class="qc">LangSmith</span><span class="qc">BAML</span><span class="qc">Tool calling</span><span class="qc">Structured outputs</span><span class="qc">Evals</span><span class="qc">Docling</span><span class="qc">Ollama</span><span class="qc">JSON Schema</span>
       </div>
     </div>
     <div class="cap">
       <div class="h">Deploy &amp; Tooling</div>
       <div class="chipset">
-        <span class="qc">Flask</span><span class="qc">Streamlit</span><span class="qc">Shiny</span><span class="qc">Python</span><span class="qc">R</span><span class="qc">SQL</span><span class="qc">C++</span><span class="qc">Java</span><span class="qc">Git</span><span class="qc">Linux</span><span class="qc">SQLite</span>
+        <span class="qc">Python</span><span class="qc">TypeScript</span><span class="qc">SQL</span><span class="qc">Next.js</span><span class="qc">Node</span><span class="qc">FastAPI</span><span class="qc">Flask</span><span class="qc">Streamlit</span><span class="qc">Postgres</span><span class="qc">SQLite</span><span class="qc">Docker</span><span class="qc">Vercel</span><span class="qc">GitHub Actions</span>
       </div>
     </div>
   </div>
@@ -502,20 +521,20 @@
 <!-- ============ ABOUT + CONTACT ============ -->
 <section class="section wrap" id="contact">
   <div class="reveal" style="margin-bottom:54px">
-    <div class="eyebrow"><span class="num">04</span> About &amp; contact</div>
+    <div class="eyebrow"><span class="num">05</span> About &amp; contact</div>
   </div>
   <div class="about-grid">
     <div class="about-body reveal">
       <p class="lq">I'm an AI Engineer who treats <em>evaluation</em> as a first-class part of building — not an afterthought.</p>
       <p>I completed my <b>B.S. in Computer Science</b> at the University of Houston in May 2026 (Magna Cum Laude, Dean's List) with a concentration in <b>Data Science &amp; Machine Learning</b> and a minor in Mathematics.</p>
-      <p>My work spans deep learning for healthcare, production fraud detection, semantic search, real-time computer vision, and retrieval-augmented GenAI. What ties it together: I ship complete systems and back every claim with reproducible metrics, explainability, and honest error analysis.</p>
-      <p>I'm <b>fluent in English and a native Spanish speaker</b>, based in Houston, and <b>available May 2026</b> on U.S. OPT — TN-visa eligible, with no H-1B sponsorship required.</p>
+      <p>Since August 2026 I’ve been an <b>AI Software Engineer at American Smart Business</b>, the sole developer of an AI operations platform for an insurance brokerage. My work spans agent orchestration, document AI, production LLM features, deep learning for healthcare and explainable ML. What ties it together: I ship complete systems and back every claim with reproducible metrics and honest error analysis.</p>
+      <p>I'm <b>fluent in English and a native Spanish speaker</b>, based in Houston, and open to <b>AI Engineer and Data Scientist roles in Austin or remote</b>. I’m on U.S. OPT, TN-visa eligible, with no H-1B sponsorship required.</p>
     </div>
 
     <div class="contact-card reveal">
       <div class="top">
         <div class="h">Let's build something measurable.</div>
-        <p>Open to AI / ML Engineer roles and serious collaborations. The fastest way to reach me:</p>
+        <p>Open to AI Engineer and Data Scientist roles and serious collaborations. The fastest way to reach me:</p>
       </div>
       <a class="clink" href="mailto:elias.arellano.campos@gmail.com">
         <span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
