@@ -158,7 +158,7 @@
 <main class="section wrap" id="work">
   <div class="reveal">
     <div class="eyebrow"><span class="num">02</span> Selected work</div>
-    <h2 class="h-sec">Six systems, built end-to-end<br />and held to the numbers.</h2>
+    <h2 class="h-sec">Seven systems, built end-to-end<br />and held to the numbers.</h2>
     <p class="lead">Agents, document AI and machine learning — architecture, evaluation and deployment, with every number traceable to code. Skim the diagrams; the detail's in the repos.</p>
   </div>
 
@@ -230,10 +230,10 @@
 
   <article class="proj reveal" data-screen-label="Project: Insurance Policy Extraction">
     <div class="proj-meta">
-      <div class="proj-index">PROJECT 03</div>
+      <div class="proj-index">PROJECT 03 — IN PROGRESS</div>
       <div class="proj-domain"><span class="sq"></span> Document AI · Local LLMs</div>
       <h3>Insurance Policy<br />Extraction</h3>
-      <p class="blurb">Spanish policy PDFs to schema-valid JSON, with the LLM never as the final authority.</p>
+      <p class="blurb">Spanish policy PDFs to schema-valid JSON on a fully local LLM, so policy data never leaves the company.</p>
       <div class="stack"><span>Python</span><span>Docling</span><span>Ollama · qwen3:8b</span><span>PyMuPDF</span><span>JSON Schema</span></div>
       <a class="proj-link" href="https://github.com/Prokalo/policy-extraction-pipeline" target="_blank" rel="noopener">View repository <span>↗</span></a>
     </div>
@@ -251,7 +251,7 @@
           <span class="flow-arrow">→</span>
           <div class="flow-node"><span class="fn-tag">Validate</span><span class="fn-label">Schema + rules</span></div>
         </div>
-        <p class="viz-cap">A router decides whether a document fits before any LLM call; low-confidence documents go to <b>manual review</b>. A deterministic parser re-reads the PDF to repair coverage rows, and JSON Schema plus business rules validate the result.</p>
+        <p class="viz-cap">A router decides whether a document fits before any LLM call; low-confidence documents go to <b>manual review</b>. A deterministic parser re-reads the PDF to repair coverage rows, and JSON Schema plus business rules validate the result. Still in progress: page layouts vary enough that extraction isn’t reliable on every policy yet.</p>
       </div>
       <div class="kstrip">
         <div class="k"><div class="n">Local</div><div class="l">LLM, no API calls</div></div>
@@ -261,9 +261,42 @@
     </div>
   </article>
 
+  <article class="proj reveal" data-screen-label="Project: Promotion Agents">
+    <div class="proj-meta">
+      <div class="proj-index">PROJECT 04</div>
+      <div class="proj-domain"><span class="sq"></span> Agents · Guarded RAG</div>
+      <h3>Promotion<br />Agents</h3>
+      <p class="blurb">A retrieval agent that checks every question and every answer before it speaks, and never sends an email without a human.</p>
+      <div class="stack"><span>LangGraph</span><span>LangChain</span><span>Postgres · pgvector</span><span>Groq</span><span>Gemini</span><span>Guardrails</span></div>
+      <a class="proj-link" href="https://github.com/E-techgod/langchain" target="_blank" rel="noopener">View repository <span>↗</span></a>
+    </div>
+    <div class="proj-body">
+      <div class="viz-block">
+        <div class="viz-title">Guarded retrieval flow</div>
+        <div class="flow">
+          <div class="flow-node"><span class="fn-tag">Guard</span><span class="fn-label">Prompt-injection check</span></div>
+          <span class="flow-arrow">→</span>
+          <div class="flow-node"><span class="fn-tag">Filter</span><span class="fn-label">Expired promos out</span></div>
+          <span class="flow-arrow">→</span>
+          <div class="flow-node"><span class="fn-tag">Retrieve</span><span class="fn-label">pgvector search</span></div>
+          <span class="flow-arrow">→</span>
+          <div class="flow-node acc"><span class="fn-tag">Judge</span><span class="fn-label">Relevance check</span></div>
+          <span class="flow-arrow">→</span>
+          <div class="flow-node"><span class="fn-tag">Answer</span><span class="fn-label">Approved context only</span></div>
+        </div>
+        <p class="viz-cap">Promotions are extracted from images into a validated schema, stored in Postgres with pgvector, and answered only from context a second model approves. A companion email agent sorts job replies and drafts a response, but <b>waits for a human</b> to approve every send.</p>
+      </div>
+      <div class="kstrip">
+        <div class="k"><div class="n">4</div><div class="l">Checks before an answer</div></div>
+        <div class="k"><div class="n">HITL</div><div class="l">Human approves sends</div></div>
+        <div class="k"><div class="n">2</div><div class="l">Model providers</div></div>
+      </div>
+    </div>
+  </article>
+
   <!-- FLAGSHIP: EEG -->
   <article class="proj flagship reveal" data-screen-label="Project: EEG">
-    <div class="proj-index">PROJECT 04 — DATA SCIENCE</div>
+    <div class="proj-index">PROJECT 05 — DATA SCIENCE</div>
     <div class="proj-domain"><span class="sq"></span> Deep Learning · Healthcare</div>
     <h3>EEG Seizure Detection</h3>
     <p class="blurb">Four architectures benchmarked for seizure-onset detection on 23-channel pediatric EEG — measuring exactly what temporal modeling adds.</p>
@@ -343,7 +376,7 @@
   <!-- FRAUD -->
   <article class="proj reveal" data-screen-label="Project: Fraud">
     <div class="proj-meta">
-      <div class="proj-index">PROJECT 05</div>
+      <div class="proj-index">PROJECT 06</div>
       <div class="proj-domain"><span class="sq"></span> Machine Learning · Fintech</div>
       <h3>Fraud Detection System</h3>
       <p class="blurb">A Random Forest trained on 6.36M transactions that shows why it flagged each one, with SHAP.</p>
@@ -395,31 +428,59 @@
     </div>
   </article>
 
-  <article class="proj reveal" data-screen-label="Project: LLM Engineering Toolkit">
+  <!-- AMAZON -->
+  <article class="proj reveal" data-screen-label="Project: Search">
     <div class="proj-meta">
-      <div class="proj-index">PROJECT 06</div>
-      <div class="proj-domain"><span class="sq"></span> LLM Engineering</div>
-      <h3>LLM Engineering<br />Toolkit</h3>
-      <p class="blurb">Three small, tested libraries for working across LLM providers.</p>
-      <div class="stack"><span>Python</span><span>Groq</span><span>Anthropic</span><span>OpenAI</span><span>Gemini</span><span>Pydantic</span><span>pytest</span></div>
-      <a class="proj-link" href="https://github.com/E-techgod/llm-chatbot" target="_blank" rel="noopener">View repository <span>↗</span></a>
+      <div class="proj-index">PROJECT 07</div>
+      <div class="proj-domain"><span class="sq"></span> NLP · Information Retrieval</div>
+      <h3>Amazon Opinion<br />Search Engine</h3>
+      <p class="blurb">Swapped Boolean keyword search for SBERT semantic retrieval over 210K+ reviews — higher precision, far less noise, measured on five real opinion queries.</p>
+      <div class="stack"><span>SBERT</span><span>NLP</span><span>Inverted index</span></div>
+      <a class="proj-link" href="https://github.com/E-techgod/amazon_search_engine" target="_blank" rel="noopener">View repository <span>↗</span></a>
     </div>
     <div class="proj-body">
       <div class="viz-block">
-        <div class="viz-title">Three repos, one theme: provider-independent LLM code</div>
+        <div class="viz-title">Retrieval pipeline</div>
         <div class="flow">
-          <div class="flow-node"><span class="fn-tag">Chat</span><span class="fn-label">4-provider fallback</span></div>
+          <div class="flow-node"><span class="fn-tag">Query</span><span class="fn-label">"audio quality: poor"</span></div>
           <span class="flow-arrow">→</span>
-          <div class="flow-node acc"><span class="fn-tag">Client</span><span class="fn-label">One streaming API</span></div>
+          <div class="flow-node"><span class="fn-tag">Clean</span><span class="fn-label">Preprocess</span></div>
           <span class="flow-arrow">→</span>
-          <div class="flow-node"><span class="fn-tag">Extract</span><span class="fn-label">Tool calling + evals</span></div>
+          <div class="flow-node acc"><span class="fn-tag">Embed</span><span class="fn-label">SBERT</span></div>
+          <span class="flow-arrow">→</span>
+          <div class="flow-node"><span class="fn-tag">Match</span><span class="fn-label">Cosine top-k</span></div>
+          <span class="flow-arrow">→</span>
+          <div class="flow-node"><span class="fn-tag">Output</span><span class="fn-label">Ranked reviews</span></div>
         </div>
-        <p class="viz-cap"><a href="https://github.com/E-techgod/llm-chatbot" target="_blank" rel="noopener">llm-chatbot</a> falls back across four providers; <a href="https://github.com/E-techgod/multi-model-api-wrapper" target="_blank" rel="noopener">multi-model-api-wrapper</a> gives one streaming client with normalized errors and cost tracking; <a href="https://github.com/E-techgod/pdf-data-extractor" target="_blank" rel="noopener">pdf-data-extractor</a> does tool-calling extraction scored against a golden set.</p>
       </div>
-      <div class="kstrip">
-        <div class="k"><div class="n">4</div><div class="l">Providers</div></div>
-        <div class="k"><div class="n">203</div><div class="l">Tests across two repos</div></div>
-        <div class="k"><div class="n">CI</div><div class="l">GitHub Actions</div></div>
+      <div class="viz-2" style="margin-top:30px">
+        <div class="viz-block">
+          <div class="viz-title">Avg precision ↑ (higher better)</div>
+          <div class="barchart">
+            <div class="bc-row best"><span class="bc-label">SBERT</span><span class="bc-track"><span class="bc-fill" data-w="57.8"></span></span><span class="bc-val">0.578</span></div>
+            <div class="bc-row"><span class="bc-label">Lang. model</span><span class="bc-track"><span class="bc-fill" data-w="55.0"></span></span><span class="bc-val">0.550</span></div>
+            <div class="bc-row"><span class="bc-label">Boolean</span><span class="bc-track"><span class="bc-fill" data-w="39.1"></span></span><span class="bc-val">0.391</span></div>
+          </div>
+        </div>
+        <div class="viz-block">
+          <div class="viz-title">Docs retrieved ↓ (lower better)</div>
+          <div class="barchart">
+            <div class="bc-row down"><span class="bc-label">Boolean</span><span class="bc-track"><span class="bc-fill" data-w="100"></span></span><span class="bc-val">1,278</span></div>
+            <div class="bc-row down"><span class="bc-label">Lang. model</span><span class="bc-track"><span class="bc-fill" data-w="45.5"></span></span><span class="bc-val">582</span></div>
+            <div class="bc-row best"><span class="bc-label">SBERT</span><span class="bc-track"><span class="bc-fill" data-w="16.9"></span></span><span class="bc-val">216</span></div>
+          </div>
+        </div>
+      </div>
+      <p class="viz-cap">Five real-world opinion queries · <b>+47.7%</b> precision (0.39 → 0.58) while cutting retrieved docs <b>83%</b>.</p>
+      <div class="viz-block" style="margin-top:28px">
+        <div class="viz-title">Evaluation queries · aspect → opinion</div>
+        <div class="chipset">
+          <span class="qc">audio quality <span class="qa">→</span> <em>poor</em></span>
+          <span class="qc">wifi signal <span class="qa">→</span> <em>strong</em></span>
+          <span class="qc">mouse button <span class="qa">→</span> <em>click problem</em></span>
+          <span class="qc">gps map <span class="qa">→</span> <em>useful</em></span>
+          <span class="qc">image quality <span class="qa">→</span> <em>sharp</em></span>
+        </div>
       </div>
     </div>
   </article>
@@ -427,7 +488,9 @@
   <div class="reveal" style="margin-top:40px">
     <div class="viz-title">More projects</div>
     <div class="chipset">
-      <a class="qc" href="https://github.com/E-techgod/amazon_search_engine" target="_blank" rel="noopener">Amazon opinion search <em>· AP 0.39 → 0.58</em></a>
+      <a class="qc" href="https://github.com/E-techgod/llm-chatbot" target="_blank" rel="noopener">LLM chatbot <em>· 4-provider fallback</em></a>
+      <a class="qc" href="https://github.com/E-techgod/multi-model-api-wrapper" target="_blank" rel="noopener">Multi-model API wrapper</a>
+      <a class="qc" href="https://github.com/E-techgod/pdf-data-extractor" target="_blank" rel="noopener">PDF data extractor <em>· golden-set evals</em></a>
       <a class="qc" href="https://github.com/E-techgod/f1_driver_recognition" target="_blank" rel="noopener">F1 driver recognition <em>· &lt;100 ms</em></a>
       <a class="qc" href="https://github.com/E-techgod/AI-Tennis" target="_blank" rel="noopener">Tennis RAG coach</a>
       <a class="qc" href="https://github.com/E-techgod/document-chunker" target="_blank" rel="noopener">Document chunker <em>· 0 bad splits</em></a>
